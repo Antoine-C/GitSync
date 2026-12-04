@@ -1,3 +1,3 @@
 # \[branch-test] RT other
 
-Other page base.
+Other page base. S2 edit on other page.
