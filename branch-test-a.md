@@ -1,3 +1,3 @@
 # \[branch-test] A
 
-version 2 (CR3)
+version 1
